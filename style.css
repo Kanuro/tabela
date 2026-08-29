@@ -1,45 +1,65 @@
-
-body{
-
-background-color: aliceblue;
-
+:root { 
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: #e2e8f0; /* Texto principal em cinza claro para não cansar a vista */
 }
 
-:root{ 
-
-font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-color: black;
+body {
+  background-color: #0f172a; /* Fundo escuro azulado elegante */
+  padding: 20px;
 }
 
-
-
-
-thead{
-
-    background-color: rgb(193, 187, 242);
-    color:rgb(0, 0, 0)
-    
-}
-tbody{
-
-    background-color: rgb(248, 245, 249);
-}
-
-table, th, td{
-   border: 1px solid rgb(0, 0, 0);
-   border-collapse: collapse;
+/* Estilização da Tabela */
+table {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background-color: #1e293b; /* Superfície do corpo da tabela */
+  
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.5);
+  border: 1px solid #334155; /* Borda sutil no contorno da tabela */
 }
 
-th, td{
-padding: 5px 10px;
-
+/* Cabeçalho */
+thead {
+  background-color: #5b21b6; /* Roxo escuro vibrante */
+  color: #f1f5f9;
 }
 
-table tr:nth-child(even){
-background-color: rgb(219, 219, 219);
-
-
+th {
+  padding: 14px 18px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid #7c3aed; /* Linha de destaque sob o cabeçalho */
 }
 
+/* Células e Linhas */
+td {
+  padding: 12px 18px;
+  font-size: 0.95rem;
+  color: #cbd5e1;
+}
 
+tbody tr {
+  border-bottom: 1px solid #334155; /* Divisória sutil entre linhas */
+  transition: background-color 0.2s ease;
+}
 
+/* Linhas alternadas (Efeito Zebrado sutil) */
+tbody tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+/* Destaque ao passar o mouse */
+tbody tr:hover {
+  background-color: rgba(124, 58, 237, 0.15); /* Brilho lilás translúcido */
+}
+
+/* Remove a última borda para não quebrar o canto arredondado */
+tbody tr:last-child {
+  border-bottom: none;
+}
